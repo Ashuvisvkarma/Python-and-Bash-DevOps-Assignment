@@ -1,0 +1,4 @@
+Welcome to Python and Bash Assignment!
+This file is created using Python.
+Learning Python File Handling.
+Task 3: Write to a File completed.
